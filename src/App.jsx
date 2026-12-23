@@ -96,11 +96,11 @@ function App() {
           <h1 id="heroTitle">
             {birthdayReached ? (
               <>
-                Happy Birthday <span className="highlight">[RIYA]</span> 🎂
+                Happy Birthday <span className="highlight">[ANJALI]</span> 🎂
               </>
             ) : (
               <>
-                Counting down to <span className="highlight">[RIYA]'s</span>{" "}
+                Counting down to <span className="highlight">[ANJALI]'s</span>{" "}
                 special day 🎂
               </>
             )}
@@ -170,7 +170,7 @@ function App() {
         </button>
         <Gallery isActive={currentPage === 4} />
         <section className="final">
-          <h2 className="final-message">💖 FAV SIS — [RIYA] 💖</h2>
+          <h2 className="final-message">💖 FAV BESTIE — [ANJALI] 💖</h2>
           <p className="final-subtitle">Always keep smiling and be happy ✨</p>
         </section>
       </div>
