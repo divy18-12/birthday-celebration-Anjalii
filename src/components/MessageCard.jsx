@@ -13,17 +13,19 @@ function MessageCard({ isActive }) {
   const curtainHintRef = useRef(null);
   const messageContentRef = useRef(null);
 
-  const message = `[DEAR RIYAA/PANDA],
+  const message = `[DEAR ANJALI/KUTTI],
 
-A very Happyyy Birthday to youuuu Riyaaa🥳
-Every laugh we share, every secret we keep, and every memory we create makes my life more beautiful
- May this year bring you endless smiles, peace, and everything your heart desires 🤍
+A very Happyyy Birthday to youuuu Dogiii🥳🎂
 
-Always Stay Happy and keep smiling ❣️
+You are the one who is always there for me in any situation, with a whole sweet soul then anyone🫶🏻🥹
+ I'm so grateful to have you in my life❤️🫶🏻
 
-Happy Birthday! 🎉
+You bring so much warmth and sweetness into my life✨ Every moment with you is precious and full of happiness 🥰
 
-— [KRISS]`;
+On your special day, I wish you all the happiness, love, and joy that you deserve.
+May this year bring you countless beautiful moments and wonderful memories and you always remain Happy and smiling 🥹
+
+— [Suar]`;
 
   // Handle page transitions
   useEffect(() => {
